@@ -1,0 +1,212 @@
+.contacts {
+  margin: 0 20px;
+}
+.contacts__wrapper {
+  margin-top: 100px;
+  margin-bottom: 90px;
+}
+.contacts__box {
+  gap: 20px;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+.contacts__left {
+  -webkit-box-flex: 1;
+      -ms-flex: 1 0 calc(50% - 20px);
+          flex: 1 0 calc(50% - 20px);
+  padding: 50px;
+  background: #f4faff;
+  border-radius: 24px;
+}
+@media (max-width: 545px) {
+  .contacts__left {
+    padding: 30px 20px 20px 20px;
+  }
+}
+.contacts__left-box {
+  max-width: 445px;
+}
+@media (max-width: 545px) {
+  .contacts__left-box {
+    max-width: 100%;
+  }
+}
+.contacts__subtitle {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  color: #335d93;
+  margin-bottom: 30px;
+}
+@media (max-width: 480px) {
+  .contacts__subtitle {
+    font-size: 14px;
+  }
+}
+.contacts__whatsapp {
+  margin-bottom: 40px;
+  gap: 30px;
+}
+@media (max-width: 480px) {
+  .contacts__whatsapp {
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+  }
+}
+.contacts__whatsapp-icon {
+  width: 72px;
+  height: 72px;
+}
+@media (max-width: 480px) {
+  .contacts__whatsapp-icon {
+    width: 48px;
+    height: 48px;
+  }
+}
+.contacts__icon-title {
+  font-weight: 700;
+  font-size: 24px;
+  color: #203253;
+  margin-bottom: 10px;
+}
+@media (max-width: 480px) {
+  .contacts__icon-title {
+    font-size: 16px;
+  }
+}
+.contacts__whatsapp-link {
+  font-weight: 400;
+  font-size: 18px;
+  color: #335d93;
+  text-decoration: none;
+}
+@media (max-width: 480px) {
+  .contacts__whatsapp-link {
+    font-size: 16px;
+  }
+}
+.contacts__email {
+  margin-bottom: 40px;
+  gap: 30px;
+}
+@media (max-width: 480px) {
+  .contacts__email {
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+  }
+}
+.contacts__email-icon {
+  width: 72px;
+  height: 72px;
+}
+@media (max-width: 480px) {
+  .contacts__email-icon {
+    width: 48px;
+    height: 48px;
+  }
+}
+.contacts__email-link {
+  font-weight: 400;
+  font-size: 18px;
+  color: #335d93;
+  text-decoration: none;
+}
+@media (max-width: 480px) {
+  .contacts__email-link {
+    font-size: 16px;
+  }
+}
+.contacts__address {
+  margin-bottom: 40px;
+  gap: 30px;
+}
+@media (max-width: 480px) {
+  .contacts__address {
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+  }
+}
+.contacts__address-icon {
+  width: 72px;
+  height: 72px;
+}
+@media (max-width: 480px) {
+  .contacts__address-icon {
+    width: 48px;
+    height: 48px;
+  }
+}
+.contacts__address-text {
+  font-weight: 400;
+  font-size: 18px;
+  color: #335d93;
+}
+@media (max-width: 480px) {
+  .contacts__address-text {
+    font-size: 16px;
+  }
+}
+.contacts__buttons {
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 20px;
+}
+.contacts__btn-more {
+  display: inline-block;
+  padding: 25px 50px;
+  background: #203253;
+  border-radius: 16px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+}
+@media (max-width: 545px) {
+  .contacts__btn-more {
+    width: 100%;
+  }
+}
+.contacts__btn-gmap {
+  display: inline-block;
+  padding: 25px 50px;
+  background: #e6f1fa;
+  border-radius: 16px;
+  color: #203253;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+}
+@media (max-width: 545px) {
+  .contacts__btn-gmap {
+    width: 100%;
+  }
+}
+.contacts__right {
+  -webkit-box-flex: 1;
+      -ms-flex: 1 0 calc(50% - 20px);
+          flex: 1 0 calc(50% - 20px);
+}
+.contacts__warehouse-1 {
+  background: url(../img/page-contacts/contacts-1.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  height: 343px;
+  margin-bottom: 20px;
+  border-radius: 24px;
+}
+.contacts__warehouse-1 img {
+  border-radius: 24px;
+}
+.contacts__warehouse-2 {
+  background: url(../img/page-contacts/contacts-2.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  height: 343px;
+  border-radius: 24px;
+}
+.contacts__warehouse-2 img {
+  border-radius: 24px;
+}

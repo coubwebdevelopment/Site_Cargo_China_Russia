@@ -1,0 +1,55 @@
+.faq {
+  margin: 0 20px;
+}
+.faq__wrapper {
+  margin-top: 100px;
+  margin-bottom: 90px;
+}
+.faq__title-box {
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 52px;
+}
+.faq__subtitle {
+  margin-left: auto;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 1 630px;
+          flex: 0 1 630px;
+  font-size: 18px;
+}
+.faq__accordion {
+  padding: 90px 45px;
+  background: #f4faff;
+  border-radius: 24px;
+}
+.faq__accordion-title-box {
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 0 45px;
+  cursor: pointer;
+}
+.faq__accordion-title-box.active .faq__accordion-icon {
+  rotate: 180deg;
+}
+.faq__accordion-icon {
+  margin-left: auto;
+}
+.faq__accordion-title-box.active {
+  background: #f3f3f3;
+}
+.faq__accordion-title {
+  font-weight: 700;
+  font-size: 32px;
+  color: #203253;
+  padding: 30px 0;
+}
+.faq__accordion-text {
+  display: none;
+  padding: 60px 45px;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 140%;
+  color: #203253;
+}

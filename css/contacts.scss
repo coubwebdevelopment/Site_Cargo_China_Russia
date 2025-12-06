@@ -1,0 +1,249 @@
+.contacts {
+    margin: 0 20px;
+
+    // .contacts__wrapper
+    &__wrapper {
+        margin-top: 100px;
+        margin-bottom: 90px;
+    }
+
+    // .contacts__box
+    &__box {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    // .contacts__left
+    &__left {
+        flex: 1 0 calc(50% - 20px);
+        padding: 50px;
+        background: #f4faff;
+        border-radius: 24px;
+
+        @media (max-width: 545px) {
+            padding: 30px 20px 20px 20px;
+        }
+    }
+
+    // .contacts__left-box 
+    &__left-box {
+        max-width: 445px;
+
+        @media (max-width: 545px) {
+            max-width: 100%;
+        }
+    }
+
+    // .contacts__subtitle
+    &__subtitle {
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 140%;
+        color: #335d93;
+        margin-bottom: 30px;
+
+        @media (max-width: 480px) {
+            font-size: 14px;
+        }
+    }
+
+    // .contacts__whatsapp
+    &__whatsapp {
+        margin-bottom: 40px;
+        gap: 30px;
+
+        @media (max-width: 480px) {
+            align-items: center;
+        }
+    }
+
+    // .contacts__whatsapp-icon
+    &__whatsapp-icon {
+        width: 72px;
+        height: 72px;
+
+        @media (max-width: 480px) {
+            width: 48px;
+            height: 48px;
+        }
+    }
+
+    // .contacts__whatsapp-content
+    &__whatsapp-content {}
+
+    // .contacts__icon-title
+    &__icon-title {
+        font-weight: 700;
+        font-size: 24px;
+        color: #203253;
+        margin-bottom: 10px;
+
+        @media (max-width: 480px) {
+            font-size: 16px;
+        }
+    }
+
+    // .contacts__whatsapp-title
+    &__whatsapp-title {}
+
+    // .contacts__whatsapp-link
+    &__whatsapp-link {
+        font-weight: 400;
+        font-size: 18px;
+        color: #335d93;
+        text-decoration: none;
+
+        @media (max-width: 480px) {
+            font-size: 16px;
+        }
+    }
+
+    // .contacts__email
+    &__email {
+        margin-bottom: 40px;
+        gap: 30px;
+
+        @media (max-width: 480px) {
+            align-items: center;
+        }
+    }
+
+    // .contacts__email-icon
+    &__email-icon {
+        width: 72px;
+        height: 72px;
+
+        @media (max-width: 480px) {
+            width: 48px;
+            height: 48px;
+        }
+    }
+
+    // .contacts__email-content
+    &__email-content {}
+
+    // .contacts__email-title
+    &__email-title {}
+
+    // .contacts__email-link
+    &__email-link {
+        font-weight: 400;
+        font-size: 18px;
+        color: #335d93;
+        text-decoration: none;
+
+        @media (max-width: 480px) {
+            font-size: 16px;
+        }
+    }
+
+    // .contacts__address
+    &__address {
+        margin-bottom: 40px;
+        gap: 30px;
+
+        @media (max-width: 480px) {
+            align-items: center;
+        }
+    }
+
+    // .contacts__address-icon
+    &__address-icon {
+        width: 72px;
+        height: 72px;
+
+        @media (max-width: 480px) {
+            width: 48px;
+            height: 48px;
+        }
+    }
+
+    // .contacts__address-content
+    &__address-content {}
+
+    // .contacts__address-title
+    &__address-title {}
+
+    // .contacts__address-text
+    &__address-text {
+        font-weight: 400;
+        font-size: 18px;
+        color: #335d93;
+
+        @media (max-width: 480px) {
+            font-size: 16px;
+        }
+    }
+
+    // .contacts__buttons
+    &__buttons {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    // .contacts__btn-more
+    &__btn-more {
+        display: inline-block;
+        padding: 25px 50px;
+        background: #203253;
+        border-radius: 16px;
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        text-align: center;
+
+        @media (max-width: 545px) {
+            width: 100%;
+        }
+    }
+
+    // .contacts__btn-gmap
+    &__btn-gmap {
+        display: inline-block;
+        padding: 25px 50px;
+        background: #e6f1fa;
+        border-radius: 16px;
+        color: #203253;
+        text-decoration: none;
+        font-weight: 600;
+        text-align: center;
+
+        @media (max-width: 545px) {
+            width: 100%;
+        }
+    }
+
+    // .contacts__right
+    &__right {
+        flex: 1 0 calc(50% - 20px);
+    }
+
+    // .contacts__warehouse-1
+    &__warehouse-1 {
+        background: url(../img/page-contacts/contacts-1.jpg);
+        background-repeat: no-repeat;
+        background-position: center center;
+        height: 343px;
+        margin-bottom: 20px;
+        border-radius: 24px;
+    }
+
+    // .contacts__warehouse-1 img
+    &__warehouse-1 img {
+        border-radius: 24px;
+    }
+
+    // .contacts__warehouse-2
+    &__warehouse-2 {
+        background: url(../img/page-contacts/contacts-2.jpg);
+        background-repeat: no-repeat;
+        background-position: center center;
+        height: 343px;
+        border-radius: 24px;
+    }
+
+    // .contacts__warehouse-2 img
+    &__warehouse-2 img {
+        border-radius: 24px;
+    }
+}
